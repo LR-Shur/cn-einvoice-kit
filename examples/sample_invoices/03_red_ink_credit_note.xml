@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EInvoice>
+  <Header>
+    <EIid>26312000000300030003</EIid>
+    <Version>0.3</Version>
+    <InherentLabel>
+      <GeneralOrSpecialVAT>
+        <LabelCode>02</LabelCode>
+        <LabelName>电子发票（普通发票）</LabelName>
+      </GeneralOrSpecialVAT>
+    </InherentLabel>
+  </Header>
+  <EInvoiceData>
+    <SellerInformation>
+      <SellerIdNum>91330106MA00TEST01</SellerIdNum>
+      <SellerName>云端算力服务有限公司</SellerName>
+    </SellerInformation>
+    <BuyerInformation>
+      <BuyerIdNum>91110108MA00DEMO01</BuyerIdNum>
+      <BuyerName>示例科技有限公司</BuyerName>
+    </BuyerInformation>
+    <BasicInformation>
+      <TotalAmWithoutTax>-300.00</TotalAmWithoutTax>
+      <TotalTaxAm>-30.00</TotalTaxAm>
+      <TotalTax-includedAmount>-330.00</TotalTax-includedAmount>
+      <BlueInvoiceNumber>26112000000100010001</BlueInvoiceNumber>
+      <Drawer>开票员示例</Drawer>
+      <RequestTime>2026-03-08 10:15:00</RequestTime>
+    </BasicInformation>
+    <IssuItemInformation>
+      <ItemName>*信息技术服务*云资源退订红字冲销</ItemName>
+      <SpecMod></SpecMod>
+      <MeaUnits>项</MeaUnits>
+      <Quantity>-1</Quantity>
+      <UnPrice>300.00</UnPrice>
+      <Amount>-300.00</Amount>
+      <TaxRate>0.10</TaxRate>
+      <ComTaxAm>-30.00</ComTaxAm>
+    </IssuItemInformation>
+    <AdditionalInformation>
+      <Remark>对应蓝字发票红字冲销示例</Remark>
+    </AdditionalInformation>
+  </EInvoiceData>
+  <TaxSupervisionInfo>
+    <InvoiceNumber>26312000000300030003</InvoiceNumber>
+    <IssueTime>2026-03-08</IssueTime>
+    <TaxBureauName>电子发票服务平台示例</TaxBureauName>
+  </TaxSupervisionInfo>
+</EInvoice>

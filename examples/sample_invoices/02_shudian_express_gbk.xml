@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="GBK"?>
+<EInvoice>
+  <Header>
+    <EIid>26442000000200020002</EIid>
+    <Version>0.3</Version>
+    <InherentLabel>
+      <GeneralOrSpecialVAT>
+        <LabelCode>02</LabelCode>
+        <LabelName>电子发票（普通发票）</LabelName>
+      </GeneralOrSpecialVAT>
+    </InherentLabel>
+  </Header>
+  <EInvoiceData>
+    <SellerInformation>
+      <SellerIdNum>91440300MA00TEST02</SellerIdNum>
+      <SellerName>速达物流有限公司</SellerName>
+    </SellerInformation>
+    <BuyerInformation>
+      <BuyerIdNum>91110108MA00DEMO01</BuyerIdNum>
+      <BuyerName>示例科技有限公司</BuyerName>
+    </BuyerInformation>
+    <BasicInformation>
+      <TotalAmWithoutTax>150.00</TotalAmWithoutTax>
+      <TotalTaxAm>9.00</TotalTaxAm>
+      <TotalTax-includedAmount>159.00</TotalTax-includedAmount>
+      <Drawer>开票员示例</Drawer>
+      <RequestTime>2026-03-05 10:15:00</RequestTime>
+    </BasicInformation>
+    <IssuItemInformation>
+      <ItemName>*物流辅助服务*标准快递费</ItemName>
+      <SpecMod></SpecMod>
+      <MeaUnits>票</MeaUnits>
+      <Quantity>5</Quantity>
+      <UnPrice>30.00</UnPrice>
+      <Amount>150.00</Amount>
+      <TaxRate>0.06</TaxRate>
+      <ComTaxAm>9.00</ComTaxAm>
+    </IssuItemInformation>
+    <AdditionalInformation>
+      <Remark>GBK编码数电票样本</Remark>
+    </AdditionalInformation>
+  </EInvoiceData>
+  <TaxSupervisionInfo>
+    <InvoiceNumber>26442000000200020002</InvoiceNumber>
+    <IssueTime>2026-03-05</IssueTime>
+    <TaxBureauName>电子发票服务平台示例</TaxBureauName>
+  </TaxSupervisionInfo>
+</EInvoice>
