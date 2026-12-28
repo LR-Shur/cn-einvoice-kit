@@ -50,6 +50,8 @@ cn-einvoice parse ./reimbursement_202603 --buyer "示例科技有限公司" --st
 
 Output from `cn-einvoice parse examples/sample_invoices --buyer "示例科技有限公司"` on the 8 synthetic sample files included in this repository:
 
+![cn-einvoice-kit CLI demo output](docs/cli_demo.png)
+
 ```text
   #  Status     Fmt   Date        Invoice Number        Seller                   Total (CNY)  File
 ---  ---------  ----  ----------  --------------------  ----------------------  ------------  ----------------------------
@@ -139,4 +141,6 @@ Licensed under the [MIT License](LICENSE) (Copyright © 2026 XiaoShu Studio). Al
 
 `cn-einvoice-kit` is an MIT-licensed Python CLI and library built for developers and automated workflows. For finance or admin teammates who do not use Python and also need a drag-and-drop UI with **undoable batch file renaming and A4 2-up/4-up cut-line imposition printing**, we maintain a standalone offline Win64 desktop app built on the same parsing core — **BillCraft Studio (票据工坊)**:
 
-- Project homepage: <!-- REPLACE_WITH_PAGES_URL -->
+- Zero-upload browser checker (pure client-side): https://lr-shur.github.io/tools/invoice-xml-check.html
+- Windows desktop homepage & free trial: https://lr-shur.github.io/studio/
+- Companion MCP Server (`cn-einvoice-mcp`): https://github.com/LR-Shur/cn-einvoice-mcp

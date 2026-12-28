@@ -49,6 +49,8 @@ cn-einvoice parse ./reimbursement_202603 --buyer "示例科技有限公司" --st
 
 运行 `cn-einvoice parse examples/sample_invoices --buyer "示例科技有限公司"` 的实际输出（仓库自带 8 份脱敏合成测试票据）：
 
+![cn-einvoice-kit 终端实测输出](docs/cli_demo.png)
+
 ```text
   #  Status     Fmt   Date        Invoice Number        Seller                   Total (CNY)  File
 ---  ---------  ----  ----------  --------------------  ----------------------  ------------  ----------------------------
@@ -148,4 +150,6 @@ pytest -v
 
 `cn-einvoice-kit` 面向开发者与自动化脚本场景（MIT 开源）。如果你的财务或行政同事不熟悉 Python 命令行，除了发票解析查重和台账导出外，还需要**可视化拖拽操作、可撤销批量重命名、以及 A4 二合一/四合一省纸裁剪线拼版打印**，我们也基于同一套离线解析核心维护了独立 Windows 64 位桌面端 **BillCraft Studio（票据工坊）**：
 
-- 项目主页与介绍：<!-- REPLACE_WITH_PAGES_URL -->
+- 浏览器零上传在线体检体验（纯前端离线解析）：https://lr-shur.github.io/tools/invoice-xml-check.html
+- Windows 桌面端主页与免费体验版：https://lr-shur.github.io/studio/
+- 配套 AI Agent MCP Server（`cn-einvoice-mcp`）：https://github.com/LR-Shur/cn-einvoice-mcp
